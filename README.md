@@ -1,6 +1,53 @@
 # THE GREAT HEIST
 
-Run: `pip install -r requirements.txt` then `python main.py` (Python 3.10+).
+**The Great Heist** is a 2D stealth game developed using **Python** and **Pygame**.
 
-File map and import order are described at the top of `main.py`.
-Rule of thumb: shared, changing values live in `state.py` and are always used as `st.name`.
+Play as a thief trying to steal valuable artifacts from a museum while avoiding security cameras, laser systems, and police guards.
+
+## 🎮 About the Game
+
+- Genre: 2D Stealth
+- Built with: Python and Pygame
+- Main objective: Steal valuable museum artifacts while avoiding security.
+
+## ⬇️ Download and Play
+
+**Windows users:**
+
+1. Open the [Releases page](../../releases).
+2. Download the latest `TheGreatHeist.exe` file.
+3. Run the downloaded file to start playing.
+
+> The executable will be available after a release is published.
+
+## 💻 Run from Source
+
+You can also run the game using Python.
+
+**Requirements:** Python 3.10 or later.
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Shimaa-Nashat/The_Great_Heist.git
+   ```
+2. Open the project folder:
+   ```bash
+   cd The_Great_Heist
+   ```
+3. Install the dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Run the game:
+   ```bash
+   python main.py
+   ```
+
+## 🛠️ Built With
+
+- Python
+- Pygame
+
+## 📁 Repository
+
+[The Great Heist on GitHub](https://github.com/Shimaa-Nashat/The_Great_Heist)
