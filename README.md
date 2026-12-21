@@ -12,13 +12,13 @@ Play as a thief trying to steal valuable artifacts from a museum while avoiding 
 
 ## ⬇️ Download and Play
 
-**Windows users:**
+**Windows Users:**
 
-1. Open the [Releases page](../../releases).
+1. Visit the [Releases page](../../releases).
 2. Download the latest `TheGreatHeist.exe` file.
-3. Run the downloaded file to start playing.
+3. Double-click the executable to launch the game.
 
-> The executable will be available after a release is published.
+**Note:** Make sure to download the executable from the latest available release.
 
 ## 💻 Run from Source
 
